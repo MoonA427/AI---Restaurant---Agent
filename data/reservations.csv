@@ -1,0 +1,2 @@
+reservation_id,name,email,date,start_time,party_size,table_no,status,created_at
+RES-1001,Usman Tariq,usman.tariq@example.com,2027-01-15,19:00,4,T3,confirmed,2026-12-20 11:05

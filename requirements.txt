@@ -1,0 +1,6 @@
+pydantic-ai-slim[groq]>=1.0
+streamlit>=1.38
+pandas>=2.0
+python-dotenv>=1.0
+tzdata            # time zones on Windows
+pytest>=8.0

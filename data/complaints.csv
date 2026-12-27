@@ -1,0 +1,2 @@
+complaint_id,order_id,email,description,status,created_at
+CMP-1001,ORD-1001,ali.khan@example.com,Biryani arrived cold,resolved,2026-12-20 21:15

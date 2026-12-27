@@ -1,0 +1,4 @@
+order_id,name,email,address,delivery_area,items,quantity,total,status,created_at
+ORD-1001,Ali Khan,ali.khan@example.com,"House 12, Street 4, Block 5",Clifton,Chicken Biryani; Garlic Naan,2; 3,2500,delivered,2026-12-20 19:42
+ORD-1002,Sana Malik,sana.malik@example.com,"Flat 7, Lake View Apartments, Block 6",PECHS,Chicken Karahi (Half); Roghni Naan; Mint Margarita,1; 4; 2,2880,confirmed,2026-12-21 13:10
+ORD-1003,Ali Khan,ali@example.com,House 5 Street 2,Clifton,Chicken Biryani; Paneer Tikka,1; 1,1900,confirmed,2026-12-27 23:00
